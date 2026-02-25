@@ -1,0 +1,191 @@
+body {
+    padding: 20px;
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(to right, #d4d4d4, #26658c);
+    margin: 0;
+}
+
+.logo {
+    margin-top: -40px; 
+}
+
+.header {
+    display: flex; 
+    align-items: flex-start; 
+    padding: 5px 10px; 
+    height: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); 
+    gap: 15px;
+    padding: 5px;
+    text-align: center;
+    justify-content: center;
+    position: absolute;
+    right: 500px;
+}
+
+.card-perfil {
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.card-cursos {
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.card-carrinho {
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.perfil-tag {
+    font-size: 15px;
+    color: #ffffff;
+    display: block;
+    margin-bottom: -25px;
+    font-family: "SN Pro", sans-serif;
+}
+
+.cursos-tag {
+    font-size: 15px;
+    color: #ffffff;
+    display: block;
+    margin-bottom: -25px;
+    font-family: "SN Pro", sans-serif;
+}
+
+.carrinho-tag {
+    font-size: 15px;
+    color: #ffffff;
+    display: block;
+    margin-bottom: 0px;
+    font-family: "SN Pro", sans-serif;
+}
+
+.acoes {
+    margin-left: auto; 
+    display: flex; 
+    gap: 5px; 
+    margin-top: -10px; 
+}
+
+
+.acoes button {
+    border: none;
+    background: none;
+    cursor: pointer; 
+}
+
+
+.acoes img {
+    width: 50px;
+    height: 50px
+}
+
+
+.banner-card {
+    width: 900px;
+    max-width: 900px; 
+    height: 200px;
+    background-size: xx-small;
+    background-position: left;
+    border-radius: 20px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    color: rgb(255, 254, 254);
+    padding: 50px;
+    margin: 0;
+    transition: transform 0.8s ;
+}
+
+.banner-content {
+    text-align: start;
+}
+
+.banner-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.banner-content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    opacity: 0.9;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.banner-card:hover {
+    transform: translateY(-5px);
+}
+
+h3 {
+    font-family: "Open Sans", sans-serif;
+}
+
+h4 {
+    font-family: "Open Sans", sans-serif;
+    opacity: 0.5; 
+}
+
+.cursos {
+    display: grid;    
+    gap: 25px; 
+    padding: 20px;
+}
+
+.card-curso {
+    background: white;
+    border-radius: 15px; 
+    padding: 25px;
+    cursor: pointer;
+    transition: 0.3s; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.card-curso:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.curso-tag {
+    font-size: 12px;
+    color: #888;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card-curso h2 {
+    margin: 0;
+    color: #093475;
+}
+
+.card-curso p {
+    margin-top: 10px;
+    color: #555;
+}
+
+
+
+
+

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portal do Aluno</title>
+</head>
+
+<body>
+    <header>
+        <header class="header">
+
+            <img src="assets/unicampus.png" class="logo" width="350">
+
+            <main class="cards">
+
+                <div class="card-perfil" onclick="abrirPerfil('perfil')">
+                    <span class="perfil-tag">Perfil</span>
+                </div>
+
+                <div class="card-cursos" onclick="abrirCurso('cursos')">
+                    <span class="cursos-tag">Cursos</span>
+                </div>
+
+                <div class="card-carrinho" onclick="abrirCarrinho('carrinho')">
+                    <span class="carrinho-tag">Carrinho</span>
+                </div>
+
+            </main>
+
+
+            <div class="acoes">
+                <button onclick="abrirCarrinho()">
+                    <img src="assets/carrin.png">
+                </button>
+
+                <button onclick="abrirPerfil()">
+                    <img src="assets/icon.png">
+                </button>
+            </div>
+        </header>
+
+        <div class="banner-card">
+            <div class="banner-content">
+                <h1>ANÁLISE DE SISTEMAS</h1>
+                <p>formando profissionais capacitados para criar, desenvolver e inovar soluções tecnológicas no mercado digital.</p>
+            </div>
+        </div>
+
+        <main class="cursos">
+
+            <div class="card-curso" onclick="abrirCurso('estruturas')">
+                <span class="curso-tag">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</span>
+                <h2>Estruturas de Dados</h2>
+                <p>Aprenda como organizar e manipular dados de forma eficiente.</p>
+            </div>
+
+            <div class="card-curso" onclick="abrirCurso('modelagem')">
+                <span class="curso-tag">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</span>
+                <h2>Modelagem de Sistemas</h2>
+                <p>Entenda como planejar sistemas antes da programação.</p>
+            </div>
+
+            <div class="card-curso" onclick="abrirCurso('paradigmas')">
+                <span class="curso-tag">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</span>
+                <h2>Paradigmas de Programação</h2>
+                <p>Explore diferentes formas de pensar e desenvolver software.</p>
+            </div>
+
+            <div class="card-curso" onclick="abrirCurso('banco')">
+                <span class="curso-tag">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</span>
+                <h2>Banco de Dados</h2>
+                <p>Domine tecnologias e linguagens de armazenamento de dados.</p>
+            </div>
+        </main>
+        <footer>
+
+        </footer>
+</body>
+
+</html>
